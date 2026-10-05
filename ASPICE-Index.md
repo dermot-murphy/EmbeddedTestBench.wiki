@@ -1,8 +1,10 @@
+<img src="https://github.com/dermot-murphy/EmbeddedTestBench/raw/main/assets/brand/png/headers/github_header.png" alt="Embedded Test Bench" width="100%">
+
 # ASPICE CL2 Documentation
 
 **Embedded Test Bench** | Automotive SPICE® PAM v4.0 | Capability Level 2
 
-*Generated from `docs/aspice/` on the `develop` branch on 2026-10-05 08:46 UTC.*
+*Generated from `docs/aspice/` on the `main` branch.*
 
 This section contains the ASPICE CL2 work products for Embedded Test Bench. The documents in the repository are the controlled copies; these pages are generated from them and are not edited by hand.
 
@@ -105,4 +107,4 @@ This section contains the ASPICE CL2 work products for Embedded Test Bench. The 
 
 ---
 
-*Source: [https://github.com/dermot-murphy/EmbeddedTestBench/tree/develop/docs/aspice](https://github.com/dermot-murphy/EmbeddedTestBench/tree/develop/docs/aspice)*
+*Source: [https://github.com/dermot-murphy/EmbeddedTestBench/tree/main/docs/aspice](https://github.com/dermot-murphy/EmbeddedTestBench/tree/main/docs/aspice)*

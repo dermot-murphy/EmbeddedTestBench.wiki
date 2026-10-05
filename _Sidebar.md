@@ -1,4 +1,25 @@
+<img src="https://github.com/dermot-murphy/EmbeddedTestBench/raw/main/assets/brand/png/logos/logo_compact.png" alt="Embedded Test Bench" width="180">
+
 ## [[Embedded Test Bench|Home]]
+
+**User Guide**
+
+- [[User Manual|User-Manual]]
+- [[Bench Runner Guide|Bench-Runner-Guide]]
+- [[Bench Self-Check Setup|Bench-Self-Check-Setup]]
+- [[Robot Keyword Catalogue|Robot-Keyword-Catalogue]]
+- [[Embedded Test Bench Monitor|Embedded-Test-Bench-Monitor]]
+- [[Documentation Overview|Documentation-Index]]
+
+**Instruments**
+
+- [[GPD-3303D Power Supply|GPD3303D-Notes]]
+- [[TTi 1604 Multimeter|TTi1604-Notes]]
+- [[SEGGER J-Link|JLink-Integration-Notes]]
+- [[S2-LP Development Kit|S2LP-Devkit-Notes]]
+- [[Nordic BLE Dongle|BLE-Dongle-Notes]]
+- [[Pico 2 + SHT30-D Thermometer|Pico-SHT30-Notes]]
+- [[TDS3014B Oscilloscope (VISA)|VISA-Determination-Report]]
 
 ---
 
