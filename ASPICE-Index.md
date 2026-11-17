@@ -60,6 +60,7 @@ This section contains the ASPICE CL2 work products for Embedded Test Bench. The 
 - [[Embedded C Coding Standard|ASPICE-Embedded-C-Coding-Standard]]
 - [[Embedded C Style Guide|ASPICE-Embedded-C-Style-Guide]]
 - [[IF001 GPD3303D Remote Control Interface|ASPICE-IF001-GPD3303D-Remote-Control-Interface]]
+- [[IF002 PicoScope3000 Driver Interface|ASPICE-IF002-PicoScope3000-Driver-Interface]]
 - [[Review Template|ASPICE-Review-Template]]
 - [[STD 001 Industry Standards Comparison|ASPICE-STD-001-Industry-Standards-Comparison]]
 - [[SVD Software Version Description|ASPICE-SVD-Software-Version-Description]]
@@ -77,6 +78,7 @@ This section contains the ASPICE CL2 work products for Embedded Test Bench. The 
 | ETB-DEV-001 | GP 2.1.1, GP 2.2.1 | [[DEV001 AI Authorship Deviation|ASPICE-DEV001-AI-Authorship-Deviation]] |
 | ETB-DEV-002 | GP 2.2.3 | [[DEV002 Independent Review Deviation|ASPICE-DEV002-Independent-Review-Deviation]] |
 | ETB-IF-001 | SYS.3, SWE.2 | [[IF001 GPD3303D Remote Control Interface|ASPICE-IF001-GPD3303D-Remote-Control-Interface]] |
+| ETB-IF-002 | SYS.3, SWE.2 | [[IF002 PicoScope3000 Driver Interface|ASPICE-IF002-PicoScope3000-Driver-Interface]] |
 | ETB-MAN3-001 | MAN.3 | [[MAN3 Project Management Plan|ASPICE-MAN3-Project-Management-Plan]] |
 | ETB-MAN5-001 | MAN.5 | [[MAN5 Risk Management Plan|ASPICE-MAN5-Risk-Management-Plan]] |
 | ETB-PA2-001 | PA 2.1, PA 2.2 | [[PA2 Capability Records|ASPICE-PA2-Capability-Records]] |
