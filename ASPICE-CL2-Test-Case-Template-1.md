@@ -12,9 +12,9 @@
 
 | Field | Value | Field | Value |
 |---|---|---|---|
-| **Document ID** | ETB-TMPL-002 | **Version** | 0.5 |
-| **Project** | Embedded Test Bench | **Date** | 2026-10-25 |
-| **Status** | Draft | **Classification** | Internal |
+| **Document ID** | ETB-TMPL-002 | **Version** | 0.8 |
+| **Project** | Embedded Test Bench | **Date** | 2026-12-02 |
+| **Status** | [by location, ETB-SUP1-001 §6.3](ASPICE-SUP1-Quality-Assurance-Plan#63-document-status) | **Classification** | Internal |
 | **Author** | Claude | **Reviewer** | Dermot Murphy |
 | **Approver** | Dermot Murphy | **Related Process** | SWE.4, SWE.5, SWE.6 |
 
@@ -31,6 +31,9 @@
 | 0.3 | 2026-10-05 | Claude | #204: Review & Approval table points to the merge of the pull request that last changed the document, which is the review and approval (ETB-SUP8-001 §5.7); no per-change signatures or dates. |
 | 0.4 | 2026-10-05 | Claude | #194: the compact brand logo added above the title, the same line in every controlled document (ETB-SUP8-001 §6.3). |
 | 0.5 | 2026-10-25 | Claude | #210: Version and Date in the identification table are links to the last revision history row, which holds them (ETB-SUP8-001 §6.2). |
+| 0.6 | 2026-11-17 | Claude | #371: the Status cell links to the status rule, ETB-SUP1-001 §6.3. A document's status follows from where it is in the repository (Released, Agreed, In review, In work) and is not written in by hand. |
+| 0.7 | 2026-11-17 | Claude | #377: Referenced Documents cite each controlled document at the version of its last numbered revision row, kept by `scripts/doc_versions.py` (ETB-SUP8-001 §6.2). |
+| 0.8 | 2026-12-02 | Claude | #380: §5 - the Problem ID of a run is its issue, `#n`, labelled `bug`; the ETB-PR-nnn number was abolished by ETB-SUP9-001 §6. |
 
 ---
 
@@ -51,11 +54,11 @@ qualification runs — where there is no code to carry the record.
 
 | Document ID | Title | Version |
 |---|---|---|
-| ETB-SWE4-001 | Embedded Test Bench Unit Verification Specification | 0.1 |
-| ETB-SWE5-001 | Embedded Test Bench Software Integration & Integration Test | 0.1 |
-| ETB-SWE6-001 | Embedded Test Bench Software Qualification Test | 0.1 |
-| ETB-SYS4-001 | Embedded Test Bench System Integration & Integration Test | 0.1 |
-| ETB-SYS5-001 | Embedded Test Bench System Qualification Test | 0.1 |
+| ETB-SWE4-001 | Embedded Test Bench Unit Verification Specification | 1.120 |
+| ETB-SWE5-001 | Embedded Test Bench Software Integration & Integration Test | 0.14 |
+| ETB-SWE6-001 | Embedded Test Bench Software Qualification Test | 0.14 |
+| ETB-SYS4-001 | Embedded Test Bench System Integration & Integration Test | 0.17 |
+| ETB-SYS5-001 | Embedded Test Bench System Qualification Test | 0.13 |
 
 ### 3.3 Scope
 
@@ -124,7 +127,7 @@ One row per execution. Do not overwrite an earlier row.
 
 | Run | Date | Tester | Build / revision | Bench | Result | Problem ID | Note |
 |---|---|---|---|---|---|---|---|
-| 1 | *YYYY-MM-DD* | *name* | *git revision* | *simulated / serial number* | *Pass / Fail / Blocked* | *ETB-PR-nnn* | |
+| 1 | *YYYY-MM-DD* | *name* | *git revision* | *simulated / serial number* | *Pass / Fail / Blocked* | *issue `#n`, labelled `bug` (ETB-SUP9-001 §6)* | |
 
 A failed run is raised as a problem under ETB-SUP9-001 before the test case is
 run again, so that the second run cannot quietly replace the first.
