@@ -57,7 +57,7 @@ Each instrument's notes list what is still unconfirmed on hardware.
 ### Getting started
 
 The latest release is on the [releases page](https://github.com/dermot-murphy/EmbeddedTestBench/releases/latest).
-Install it with pip, putting its tag, such as `v0.04.0000`, in place of `<tag>`:
+Install it with pip, putting its tag, such as `v0.05.0000`, in place of `<tag>`:
 
 ```bash
 pip install "benchtools[spec] @ git+https://github.com/dermot-murphy/EmbeddedTestBench@<tag>"
@@ -96,6 +96,7 @@ In another project's CI, use the bench runner as a GitHub Action, as shown in
 - [[Bench Tools in a Container: Investigation and Recommendation|Bench-Container-Investigation]]
 - [[PicoScope 3000D MSO — Interface Notes|PicoScope3000-Notes]]
 - [[Nordic PPK2 — Interface Notes|PPK2-Notes]]
+- [[Shaker — Interface Notes|Shaker-Notes]]
 
 ## Instruments
 

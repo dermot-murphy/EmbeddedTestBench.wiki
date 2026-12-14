@@ -13,6 +13,7 @@
 - [[Bench Tools in a Container: Investigation and Recommendation|Bench-Container-Investigation]]
 - [[PicoScope 3000D MSO — Interface Notes|PicoScope3000-Notes]]
 - [[Nordic PPK2 — Interface Notes|PPK2-Notes]]
+- [[Shaker — Interface Notes|Shaker-Notes]]
 
 **Instruments**
 
